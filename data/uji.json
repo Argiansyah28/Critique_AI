@@ -1,0 +1,61 @@
+[
+  { "teks": "batre nya awet bgt seharian gk perlu colokan", "label": [{ "nama": "baterai", "sentimen": "positif" }] },
+  { "teks": "baterainya boros parah, setengah hari udah sekarat", "label": [{ "nama": "baterai", "sentimen": "negatif" }] },
+  { "teks": "kapasitas baterainya 4400mAh sesuai deskripsi", "label": [{ "nama": "baterai", "sentimen": "netral" }] },
+  { "teks": "ngecas dari 0 ke penuh cuma 45 menit, cepet bgt", "label": [{ "nama": "baterai", "sentimen": "positif" }] },
+  { "teks": "baterainya gk jelek kok, masih kuat sampe malem", "label": [{ "nama": "baterai", "sentimen": "positif" }] },
+  { "teks": "sayang baterai nya drop cepet padahal baru sebulan", "label": [{ "nama": "baterai", "sentimen": "negatif" }] },
+
+  { "teks": "harganya mahal bgt gk masuk akal buat spek segini", "label": [{ "nama": "harga", "sentimen": "negatif" }] },
+  { "teks": "lagi promo jadi hemat 500rb, lumayan banget", "label": [{ "nama": "harga", "sentimen": "positif" }] },
+  { "teks": "harganya sesuai kualitas kok, gk nyesel bayar segini", "label": [{ "nama": "harga", "sentimen": "positif" }] },
+  { "teks": "bisa dicicil 12 bulan tanpa bunga", "label": [{ "nama": "harga", "sentimen": "netral" }] },
+  { "teks": "kemahalan sih tapi ya emang gk ada saingannya", "label": [{ "nama": "harga", "sentimen": "negatif" }] },
+  { "teks": "murah meriah, isi dompet aman", "label": [{ "nama": "harga", "sentimen": "positif" }] },
+
+  { "teks": "kenceng bgt buka aplikasi berat gk ada lag sedikitpun", "label": [{ "nama": "performa", "sentimen": "positif" }] },
+  { "teks": "sering nge lag kalo multitasking, kadang sampe restart sendiri", "label": [{ "nama": "performa", "sentimen": "negatif" }] },
+  { "teks": "panas bgt kalo dipake main game setengah jam aja", "label": [{ "nama": "performa", "sentimen": "negatif" }] },
+  { "teks": "bluetooth nya suka putus nyambung sendiri, ganggu", "label": [{ "nama": "performa", "sentimen": "negatif" }] },
+  { "teks": "chip nya M3 dengan ram 8 giga", "label": [{ "nama": "performa", "sentimen": "netral" }] },
+  { "teks": "adem gk panas walaupun dipake render lama", "label": [{ "nama": "performa", "sentimen": "positif" }] },
+
+  { "teks": "hasil fotonya tajem warnanya natural gk lebay", "label": [{ "nama": "kamera", "sentimen": "positif" }] },
+  { "teks": "kamera depan burem kalo cahaya kurang", "label": [{ "nama": "kamera", "sentimen": "negatif" }] },
+  { "teks": "video 4K nya stabil gk goyang pas jalan", "label": [{ "nama": "kamera", "sentimen": "positif" }] },
+  { "teks": "kameranya standar aja gk istimewa", "label": [{ "nama": "kamera", "sentimen": "negatif" }] },
+
+  { "teks": "layarnya terang bgt dipake diluar masih kebaca", "label": [{ "nama": "layar", "sentimen": "positif" }] },
+  { "teks": "layar nya mantul parah kena lampu langsung silau", "label": [{ "nama": "layar", "sentimen": "negatif" }] },
+  { "teks": "ada baret halus di layar pas dibuka pertama kali", "label": [{ "nama": "layar", "sentimen": "negatif" }] },
+  { "teks": "ukuran layarnya 11 inci", "label": [{ "nama": "layar", "sentimen": "netral" }] },
+
+  { "teks": "pesen sore besok pagi udah sampe, cepet bgt", "label": [{ "nama": "pengiriman", "sentimen": "positif" }] },
+  { "teks": "katanya 2 hari nyatanya seminggu baru nyampe", "label": [{ "nama": "pengiriman", "sentimen": "negatif" }] },
+  { "teks": "kurirnya nyasar terus barang ditinggal di satpam tanpa kabar", "label": [{ "nama": "pengiriman", "sentimen": "negatif" }] },
+  { "teks": "dikirim pakai kurir instan", "label": [{ "nama": "pengiriman", "sentimen": "netral" }] },
+  { "teks": "gratis ongkir dan sampenya juga on time", "label": [{ "nama": "pengiriman", "sentimen": "positif" }] },
+
+  { "teks": "packing nya tebel dilapis bubble sama kardus tambahan", "label": [{ "nama": "kemasan", "sentimen": "positif" }] },
+  { "teks": "dus nya penyok parah kaya keinjek", "label": [{ "nama": "kemasan", "sentimen": "negatif" }] },
+  { "teks": "segel udah kebuka pas diterima, curiga bekas", "label": [{ "nama": "kemasan", "sentimen": "negatif" }] },
+  { "teks": "cuma dibungkus plastik tipis doang gk ada pelindung", "label": [{ "nama": "kemasan", "sentimen": "negatif" }] },
+
+  { "teks": "seller fast respon ditanya apa aja dijawab sabar", "label": [{ "nama": "layanan", "sentimen": "positif" }] },
+  { "teks": "chat gk dibales sampe 3 hari, giliran udah bayar baru aktif", "label": [{ "nama": "layanan", "sentimen": "negatif" }] },
+  { "teks": "komplain langsung diganti unit baru tanpa ribet", "label": [{ "nama": "layanan", "sentimen": "positif" }] },
+  { "teks": "penjual gk mau kasih invoice buat klaim garansi", "label": [{ "nama": "layanan", "sentimen": "negatif" }] },
+
+  { "teks": "kameranya juara tapi baterainya boros bgt", "label": [{ "nama": "kamera", "sentimen": "positif" }, { "nama": "baterai", "sentimen": "negatif" }] },
+  { "teks": "pengiriman telat 4 hari tapi seller nya rajin kabarin jadi gk kesel", "label": [{ "nama": "pengiriman", "sentimen": "negatif" }, { "nama": "layanan", "sentimen": "positif" }] },
+  { "teks": "harganya mahal tapi layarnya emang paling bagus di kelasnya", "label": [{ "nama": "harga", "sentimen": "negatif" }, { "nama": "layar", "sentimen": "positif" }] },
+  { "teks": "packing rapi banget dan sampenya cuma 2 hari", "label": [{ "nama": "kemasan", "sentimen": "positif" }, { "nama": "pengiriman", "sentimen": "positif" }] },
+  { "teks": "performa kenceng, layar bening, tapi batre nya cepet abis dan panas", "label": [{ "nama": "performa", "sentimen": "negatif" }, { "nama": "layar", "sentimen": "positif" }, { "nama": "baterai", "sentimen": "negatif" }] },
+  { "teks": "dus penyok gara gara kurir kasar, untung seller langsung refund", "label": [{ "nama": "kemasan", "sentimen": "negatif" }, { "nama": "pengiriman", "sentimen": "negatif" }, { "nama": "layanan", "sentimen": "positif" }] },
+
+  { "teks": "mantap gan recommended seller", "label": [{ "nama": "layanan", "sentimen": "positif" }] },
+  { "teks": "bagus", "label": [] },
+  { "teks": "ok sesuai pesanan", "label": [] },
+  { "teks": "barang sudah diterima dengan baik terima kasih", "label": [] },
+  { "teks": "produknya sesuai deskripsi, warnanya hitam seperti di foto", "label": [] }
+]

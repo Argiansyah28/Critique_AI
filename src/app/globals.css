@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tinta: #1d1d1f;
+  --color-redup: #6e6e73;
+  --color-samar: #86868b;
+  --color-garis: #e3e3e6;
+  --color-permukaan: #f5f5f7;
+  --color-gelap: #101014;
+  --color-aksen: #0071e3;
+  --color-positif: #14804a;
+  --color-netral: #b0b0b6;
+  --color-negatif: #c0342c;
+
+  --font-sans:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.wadah {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .wadah {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .wadah {
+    padding-inline: 3.5rem;
+  }
+}
+
+.angka {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.015em;
+}
+
+.mata {
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--color-samar);
+}
+
+.judul-besar {
+  font-size: clamp(2rem, 1.2rem + 3.2vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+}
+
+.judul-sedang {
+  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+}
+
+.judul-kecil {
+  font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.naik {
+  animation: naik 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.naik-2 {
+  animation-delay: 0.08s;
+}
+
+.naik-3 {
+  animation-delay: 0.16s;
+}
+
+@keyframes naik {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.geser-kanan {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.geser-kanan::-webkit-scrollbar {
+  height: 6px;
+}
+
+.geser-kanan::-webkit-scrollbar-thumb {
+  background: var(--color-garis);
+  border-radius: 999px;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--color-aksen);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

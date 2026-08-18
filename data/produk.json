@@ -1,0 +1,10 @@
+[
+  { "id": "iphone-15-pro", "nama": "iPhone 15 Pro 256GB", "kategori": "Ponsel", "harga": 19999000 },
+  { "id": "iphone-15", "nama": "iPhone 15 128GB", "kategori": "Ponsel", "harga": 14999000 },
+  { "id": "macbook-air-m3", "nama": "MacBook Air M3 13 inci", "kategori": "Laptop", "harga": 18999000 },
+  { "id": "ipad-air-m2", "nama": "iPad Air M2 11 inci", "kategori": "Tablet", "harga": 10999000 },
+  { "id": "airpods-pro-2", "nama": "AirPods Pro 2 USB-C", "kategori": "Audio", "harga": 3799000 },
+  { "id": "airpods-4", "nama": "AirPods 4", "kategori": "Audio", "harga": 2299000 },
+  { "id": "watch-series-9", "nama": "Apple Watch Series 9 45mm", "kategori": "Wearable", "harga": 6499000 },
+  { "id": "magic-keyboard", "nama": "Magic Keyboard untuk iPad Air", "kategori": "Aksesori", "harga": 4999000 }
+]
