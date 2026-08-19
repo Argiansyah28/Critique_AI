@@ -2,6 +2,9 @@
 
 Marketplace reviews in Indonesia are written in heavy slang: `bat nya boros bgt`, `seller fast respon`, `dus nya penyok`. Critique AI reads them, decides which product aspects each review actually talks about, scores the sentiment of each aspect separately, and rolls the result up into a short list of what a product team should fix first — with the original customer sentence attached as evidence.
 
+## Link 
+https://critique-ai-ska8.vercel.app/
+
 **Live demo:** REPLACE_WITH_YOUR_VERCEL_URL
 
 The demo ships with sample reviews already loaded, so you can browse it without uploading anything.
